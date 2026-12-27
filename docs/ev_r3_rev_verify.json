@@ -1,0 +1,224 @@
+{
+ "generated_at": "2026-12-27 15:05:53",
+ "status": "r3_rev 内部预研整改版，待DSH定向复核；不验收、不发布",
+ "branch_model": {
+  "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\02_模型\\campus_v4_r3_rev_20261227.blend",
+  "bytes": 343114183,
+  "sha256": "7f42e21c68606e2ce50f42dd6c59ca6b4c75820dd57090f01043c73b84f18efc",
+  "mtime": "2026-12-27 14:58:06"
+ },
+ "source_models": {
+  "main": {
+   "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\02_模型\\campus_v4_all.blend",
+   "bytes": 346536969,
+   "sha256": "6cc40a4b42df57efcb79d1189df883a1b7a86ed863d32db57caea24a7b37ef30",
+   "mtime": "2026-12-26 22:14:52"
+  },
+  "r1": {
+   "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\02_模型\\campus_v4_acc_r1_20261227.blend",
+   "bytes": 347723270,
+   "sha256": "f7888910ba94cc677d3da6602d69f31b0271584e33fd69f05ea7cd31dfc92dd4",
+   "mtime": "2026-12-27 12:30:00"
+  },
+  "r2": {
+   "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\02_模型\\campus_v4_acc_r2_20261227.blend",
+   "bytes": 347201948,
+   "sha256": "970ff9238fbf6a6089754d2755c9650659906733ba9c8bd0e9420cb95af84d50",
+   "mtime": "2026-12-27 13:00:38"
+  },
+  "r3_rejected": {
+   "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\02_模型\\campus_v4_r3_evidence_20261227.blend",
+   "bytes": 337006831,
+   "sha256": "3aedf68ba3fa0b51a82a6df1f08fbb9aee79a2524368d3fff7b5c54a61234937",
+   "mtime": "2026-12-27 14:39:33"
+  }
+ },
+ "protected_hashes_match_expected": true,
+ "r3_rejected_retained_unmodified": true,
+ "r3_rev_differs_from_r2": true,
+ "object_account_r2_to_rev": {
+  "total_before": 532,
+  "total_after": 490,
+  "deleted": 42,
+  "deleted_gate_fabricated": 38,
+  "deleted_b3_stale_details": 4,
+  "changed": 3,
+  "changed_names": [
+   "学生活动中心·东厅_v4",
+   "学生活动中心·中厅_v4",
+   "学生活动中心·西厅_v4"
+  ],
+  "added": 0,
+  "added_names": [],
+  "unchanged_objects": 487,
+  "scope_note": "unchanged=对象级摘要一致(矩阵/隐藏/集合/材质/修改器/网格顶点边面UV属性)；不等于整个blend数据块零变化"
+ },
+ "datablock_counts": {
+  "before": {
+   "objects": 532,
+   "meshes": 478,
+   "materials": 118,
+   "images": 2,
+   "curves": 40,
+   "fonts": 39,
+   "collections": 2,
+   "cameras": 13,
+   "lights": 1
+  },
+  "after": {
+   "objects": 490,
+   "meshes": 440,
+   "materials": 111,
+   "images": 2,
+   "curves": 36,
+   "fonts": 37,
+   "collections": 2,
+   "cameras": 13,
+   "lights": 1
+  },
+  "materials_removed": [
+   "lm_gate_dark",
+   "lm_gate_glass",
+   "lm_text_red",
+   "roof_slate_blue",
+   "s24_stone_dark",
+   "s26_road_white",
+   "step_stone"
+  ],
+  "curves_removed": [
+   "校门·景石刻字",
+   "校门·校名大字_内",
+   "校门·校名大字_外",
+   "校门·石碑竖排校名"
+  ],
+  "fonts_removed_count": 2,
+  "note": "材质-7/曲线-4/字体-2/网格-38为删除并保存后Blender孤立数据清理副作用；图像2→2未变"
+ },
+ "p0_01_library": {
+  "restored_to_r2_identical": true,
+  "changed": false,
+  "conflict_status": "未决：99.2×98.2m vs 89–90m；不裁定不建模，等B1正射+高分卫星复核"
+ },
+ "p0_02_skylight": {
+  "added_count": 0,
+  "skylight_object_present": false,
+  "note": "撤回新增采光顶；B3西厅屋面蓝灰区性质待补拍，不命名不建模"
+ },
+ "p1_01_gate": {
+  "deleted_gate_objects": 38,
+  "ground_texture_untouched": true,
+  "residual_bright_patch_visible_in_author_render": true,
+  "note": "仅删对象；旧门址底图灰白/淡蓝亮斑仍在，未清理、已知未解决"
+ },
+ "p1_02_gym": {
+  "all_gym_changes_withdrawn": true,
+  "gym_bodies_equal_r2": true,
+  "wordmark_present": true,
+  "wordmark_equal_r2": true,
+  "wordmark_hide_render": false,
+  "wordmark_bbox": [
+   -130.752,
+   528.842,
+   19.91,
+   -115.391,
+   529.002,
+   22.424
+  ],
+  "ray_south_x-123.054_z21.29_y": 529.02,
+  "author_render_wordmark_visible": true,
+  "note": "r3主馆包埋字牌的回归已通过撤回体育馆新体量消除；旧馆体/旧配套原样保留，不代表已核实现实"
+ },
+ "p1_03_approx_claims": {
+  "superellipse_or_dome_present": false,
+  "b3_lod2_plain_prism_only": true,
+  "note": "r3超椭圆/浅穹顶已随体育馆撤回；B3仅保留旋转矩形LOD2素体，不建窗带层数，全部属内部预研非证据定案"
+ },
+ "p1_04_shotlist": {
+  "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\05_核对\\ev_r3_补拍最短清单_20261227.csv",
+  "bytes": 6639,
+  "sha256": "1d0ed8aaa5e58feca953c279af94cabc1aefd33a0e14d6eb6df35632e443f160",
+  "rows_including_header": 13,
+  "old_rejected_backup": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\_work\\r3_rev\\backup\\ev_r3_补拍最短清单_旧退回版.csv",
+  "old_backup_sha256": "9f2101f9c164e58647b326fa9542fc271005c6f2d9f120b7b29d480eb6ce2719",
+  "fixes": [
+   "P0-1/P0-5正射仅合规无人机；无无人机只能斜拍且不能称正射",
+   "A4/1m尺仅放拍摄者安全可放共面处，不贴屋顶",
+   "P1-6改公众开放平台内安全区域或湖岸步道，删除平台外侧",
+   "说明栈道降P1理由"
+  ]
+ },
+ "p2_disclosures": {
+  "datablock_side_effects": true,
+  "object_level_only_statement": true,
+  "no_parallelogram_claim": true,
+  "stale_docstring_history_kept": true,
+  "new_build_script_real_scope_documented": true,
+  "impacted_old_attachments_check_csv": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\05_核对\\ev_r3_rev_受影响旧配套目视核.csv"
+ },
+ "files_ready": {
+  "shotlist": {
+   "bytes": 6639,
+   "sha256": "1d0ed8aaa5e58feca953c279af94cabc1aefd33a0e14d6eb6df35632e443f160"
+  },
+  "impacted_csv": {
+   "path": "E:\\豆包工作区\\豆包交付\\校园建模\\校园建模2.0\\11_重建_v4\\05_核对\\ev_r3_rev_受影响旧配套目视核.csv",
+   "bytes": 4203,
+   "sha256": "7f1a3a0a8c55b5f93604dbf2135b0c08e074c1ecde4a873034acf1edfd802b18"
+  }
+ },
+ "renders_author_only": {
+  "r3rev_after_b3_oblique.png": {
+   "bytes": 858785,
+   "sha256": "d259d11178c532bbc585e04fbe3815c431b83f749273b74f4d2a8fb6ff2759c9"
+  },
+  "r3rev_after_b3_top.png": {
+   "bytes": 622255,
+   "sha256": "adfb6d862c6c0dd5cae3916678fc5243cb75d12554b0f8b4a0c2afd77dd9412b"
+  },
+  "r3rev_after_gate_site_top.png": {
+   "bytes": 619425,
+   "sha256": "0ea1ef5da32e39b4cb9d717f193711a5760e5e195012067d2085b2cb67e3e887"
+  },
+  "r3rev_after_gym_oblique.png": {
+   "bytes": 861931,
+   "sha256": "d1e7e0002bcbeb340e40d390c69b85e515460bf290b8e05257864f250a33424c"
+  },
+  "r3rev_after_gym_top.png": {
+   "bytes": 674662,
+   "sha256": "07b3aa32d860b4ed348399217984da17fdaf4a0e32345f92d77370d3c5f41be8"
+  },
+  "r3rev_after_lib_oblique.png": {
+   "bytes": 826721,
+   "sha256": "13d30601fa8d47a78c92e2ca747309a42871354a45afa2d420dd884321ece74a"
+  },
+  "r3rev_after_lib_top.png": {
+   "bytes": 610493,
+   "sha256": "abaeaecce29c342af218d1d25c333aa7784e9c7d05c35503cc362775dab15572"
+  }
+ },
+ "figures_author_only": {
+  "fig_rev_b3_r2_vs_r3rev_20261227.png": {
+   "bytes": 1480532,
+   "sha256": "c3259ad71aeb90031fd9bdc5bf9af198f08a5aac90131489f416850fcb5a0dc8"
+  },
+  "fig_rev_gate_residual_r2_vs_r3rev_20261227.png": {
+   "bytes": 879897,
+   "sha256": "cb6edd2a0d0cfcbf8ff0a83dca0067999d00907366580cc09d8dcdbaba61a90c"
+  },
+  "fig_rev_gym_wordmark_restored_20261227.png": {
+   "bytes": 1333110,
+   "sha256": "591587edb05df11c1f35c2c903cd054765dc5066931071f75e19546dc4fd0977"
+  },
+  "fig_rev_library_restored_20261227.png": {
+   "bytes": 687708,
+   "sha256": "38b6814266fcba526cbaecdb6fb2e257f8ac2003cc82ed1923262bb12a34b2a5"
+  }
+ },
+ "structural_selfcheck_pass": true,
+ "all_structural_pass": true,
+ "visual_quality_pass": null,
+ "independent_review_pass": null,
+ "all_pass": false,
+ "merged_into_main": false,
+ "published": false
+}
